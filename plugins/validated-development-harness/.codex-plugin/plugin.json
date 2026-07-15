@@ -1,6 +1,6 @@
 {
   "name": "validated-development-harness",
-  "version": "0.1.0-rc.1+codex.20260715065455",
+  "version": "0.1.0-rc.1",
   "description": "Plan, execute, verify, and hand off complex work with explicit validation.",
   "author": {
     "name": "Validated Development Harness Contributors"

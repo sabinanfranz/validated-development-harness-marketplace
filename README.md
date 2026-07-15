@@ -9,9 +9,9 @@ The plugin has no runtime dependency on OMC, MCP servers, external agent package
 
 ## Release status
 
-This checkout is a release candidate, not a public stable release. Version `0.1.0-rc.1+codex.20260715065455` passed the controlled local-checkout pilot gates for two-profile installation, exact two-skill discovery, source/cache equality, direct plan-only behavior, removal, artifact preservation, and reinstall. See the [run evidence](tests/evidence/0.1.0-rc.1+codex.20260715065455/) and [release checklist](tests/release-checklist.md).
+This checkout is a private Git release candidate, not a public stable release. Version `0.1.0-rc.1` packages the two skills for an immutable Git tag. The preceding local verification build passed controlled local-checkout pilot gates for two-profile installation, exact two-skill discovery, source/cache equality, direct plan-only behavior, removal, artifact preservation, and reinstall. See the [run evidence](tests/evidence/0.1.0-rc.1+codex.20260715065455/) and [release checklist](tests/release-checklist.md).
 
-Stable, Git-distributed, and public-directory publication remain intentionally blocked until every applicable checklist item is evidenced, including the owner's license, publisher identity, repository URL, remaining safety/resume/execute forward tests, and distribution-specific requirements.
+Stable and public-directory publication remain intentionally blocked until every applicable checklist item is evidenced, including the owner's license, publisher identity, remaining safety/resume/execute forward tests, and public-distribution requirements. Private Git distribution is limited to collaborators who already have repository access.
 
 ## Runtime contract
 
@@ -39,18 +39,18 @@ Start a new Codex task after installation so the two skills are loaded from the 
 
 ## Install from Git
 
-After publishing this repository, add its actual Git source and install the plugin:
+Grant the recipient access to the private repository, then install the immutable RC tag:
 
 ```bash
-codex plugin marketplace add owner/repository
+codex plugin marketplace add sabinanfranz/validated-development-harness-marketplace --ref v0.1.0-rc.1
 codex plugin add validated-development-harness@validated-harnesses
 ```
 
-Pin a tag or commit when reproducible installs matter.
+The recipient's Git credentials must be able to clone the private repository. Use `main` only for development; keep shared installs pinned to a tag or commit.
 
 ## Choose a distribution path
 
-- **Repository or team install:** publish this repository to an accessible Git host and use the Git marketplace commands above. This is the simplest installable distribution path.
+- **Repository or team install:** grant repository access and use the pinned Git marketplace commands above. This is the current controlled distribution path.
 - **Workspace sharing:** after installing the plugin in the ChatGPT desktop app, its owner can share it with selected workspace members or groups when workspace policy permits. See the official [Build plugins](https://learn.chatgpt.com/docs/build-plugins.md) guide.
 - **Public Plugins Directory:** use the official submission flow only after publisher verification, listing assets, website/support/privacy/terms URLs, final skills, starter prompts, and reproducible tests are ready. The official guide requires five positive and three negative submission cases; this repository keeps that routing-case shape in `tests/fixtures/routing-cases.json`. See [Submit plugins](https://learn.chatgpt.com/docs/submit-plugins.md).
 
@@ -101,9 +101,9 @@ Confirm that `codex plugin list --json` reports the intended version and start a
 
 ### Version and cache rule for maintainers
 
-Never publish changed plugin bytes under an unchanged manifest version. For a release, increment the semantic version. During local iteration, either increment the version or use Codex's `plugin-creator` cachebuster helper, which produces a version such as `0.1.0+codex.<token>`, before reinstalling. A new task is still required after every reinstall.
+Never publish changed plugin bytes under an unchanged manifest version. For a tagged release, increment the semantic version. During local iteration, either increment the version or use Codex's `plugin-creator` cachebuster helper, which produces a version such as `0.1.0+codex.<token>`, before reinstalling. Remove that local-only suffix when promoting verified bytes to a uniquely tagged release version. A new task is still required after every reinstall.
 
-The `+codex.<token>` suffix identifies a local verification build; it does not change the base release compatibility declared in [CHANGELOG.md](CHANGELOG.md).
+The `+codex.<token>` suffix identifies a local verification build; it does not change the base release compatibility declared in [CHANGELOG.md](CHANGELOG.md) and must not be used as the immutable tagged release version.
 
 Read [CHANGELOG.md](CHANGELOG.md) before resuming an artifact created by an older protocol version.
 
