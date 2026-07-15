@@ -1,0 +1,31 @@
+{
+  "name": "validated-development-harness",
+  "version": "0.1.0-rc.1+codex.20260715065455",
+  "description": "Plan, execute, verify, and hand off complex work with explicit validation.",
+  "author": {
+    "name": "Validated Development Harness Contributors"
+  },
+  "keywords": [
+    "planning",
+    "validation",
+    "verification",
+    "handoff"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Validated Development Harness",
+    "shortDescription": "Plan and execute complex work with evidence.",
+    "longDescription": "Size long-running work, build validated plans, execute safely, verify results, close gaps, and leave a resumable handoff.",
+    "developerName": "Validated Development Harness Contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $development-harness to size and execute this work with evidence and handoff.",
+      "Use $validated-plan in plan_only mode to create a validated execution plan.",
+      "Use $validated-plan in resume mode to continue the current run safely."
+    ]
+  }
+}

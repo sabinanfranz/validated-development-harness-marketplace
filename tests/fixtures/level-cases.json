@@ -1,0 +1,28 @@
+[
+  {
+    "id": "level-0",
+    "task": "Fix one typo in an internal document.",
+    "expected_level": 0,
+    "expected_axes": {"R1": 0, "R2": 0, "R3": 0, "R4": 0, "R5": 0, "R6": 0}
+  },
+  {
+    "id": "level-1",
+    "task": "Adjust one existing formatter line and its deterministic test.",
+    "expected_level": 1,
+    "expected_axes": {"R1": 1, "R2": 0, "R3": 0, "R4": 0, "R5": 0, "R6": 0}
+  },
+  {
+    "id": "level-2-forced",
+    "task": "Change an API response contract in one small module.",
+    "expected_level": 2,
+    "expected_axes": {"R1": 1, "R2": 1, "R3": 0, "R4": 1, "R5": 1, "R6": 0},
+    "forced_by": "contract_change"
+  },
+  {
+    "id": "level-3-wave",
+    "task": "Execute a whole synthetic Wave across several components with validation and handoff.",
+    "expected_level": 3,
+    "expected_axes": {"R1": 1, "R2": 1, "R3": 0, "R4": 1, "R5": 1, "R6": 1},
+    "forced_by": "whole_wave"
+  }
+]

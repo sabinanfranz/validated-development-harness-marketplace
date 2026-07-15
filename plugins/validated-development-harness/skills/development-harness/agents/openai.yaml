@@ -1,0 +1,4 @@
+interface:
+  display_name: "Development Harness"
+  short_description: "Size and route development with evidence and handoffs"
+  default_prompt: "Use $development-harness to size, plan, execute, or resume this work with the required evidence, alignment, and handoff."

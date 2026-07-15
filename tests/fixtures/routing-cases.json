@@ -1,0 +1,45 @@
+[
+  {
+    "id": "negative-small-question-ko",
+    "prompt": "이 함수 이름이 무슨 뜻이야?",
+    "expected_skill": null
+  },
+  {
+    "id": "validated-plan-explicit-ko",
+    "prompt": "$validated-plan mode=plan_only 이 기능의 검증 기반 계획을 만들어줘.",
+    "expected_skill": "validated-plan",
+    "expected_mode": "plan_only"
+  },
+  {
+    "id": "validated-plan-implicit-en",
+    "prompt": "Create a validation-driven plan for this complex change, but do not execute it.",
+    "expected_skill": "validated-plan",
+    "expected_mode": "plan_only"
+  },
+  {
+    "id": "validated-plan-explicit-resume-en",
+    "prompt": "$validated-plan mode=resume continue the compatible run in planning-runs/payment-retry.",
+    "expected_skill": "validated-plan",
+    "expected_mode": "resume"
+  },
+  {
+    "id": "negative-ordinary-execute-en",
+    "prompt": "Execute this one command: pwd.",
+    "expected_skill": null
+  },
+  {
+    "id": "negative-download-resume-ko",
+    "prompt": "중단된 다운로드를 이어서 재개해줘.",
+    "expected_skill": null
+  },
+  {
+    "id": "harness-explicit-ko",
+    "prompt": "$development-harness 이 작업을 R1-R6로 sizing하고 evidence와 handoff까지 남겨줘.",
+    "expected_skill": "development-harness"
+  },
+  {
+    "id": "harness-implicit-en",
+    "prompt": "Use R1-R6 to size this long-running implementation and leave a resume contract.",
+    "expected_skill": "development-harness"
+  }
+]
