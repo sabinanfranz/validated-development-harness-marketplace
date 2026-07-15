@@ -16,5 +16,6 @@ Artifact compatibility:
 - Remove runtime reliance on external orchestration packages and vendor-specific model routing.
 - Add immutable resume authority, a closed state machine, digest-bound independent review, portable SHA-256 baselines, two-phase product writes, pending-write recovery, explicit verification, validation calibration, gap revalidation, alignment, and handoff contracts.
 - Add clean-install, routing, non-Git, dirty-worktree, upgrade, and uninstall release gates.
+- Publish the immutable `v0.1.0-rc.1` tag for controlled private Git pilots and record exact-tag install evidence.
 
 The stable version remains unreleased until the full release checklist passes. Local verification builds add a `+codex.<token>` suffix to `0.1.0-rc.1`.

@@ -9,7 +9,7 @@ The plugin has no runtime dependency on OMC, MCP servers, external agent package
 
 ## Release status
 
-This checkout is a private Git release candidate, not a public stable release. Version `0.1.0-rc.1` packages the two skills for an immutable Git tag. The preceding local verification build passed controlled local-checkout pilot gates for two-profile installation, exact two-skill discovery, source/cache equality, direct plan-only behavior, removal, artifact preservation, and reinstall. See the [run evidence](tests/evidence/0.1.0-rc.1+codex.20260715065455/) and [release checklist](tests/release-checklist.md).
+This checkout is a private Git release candidate, not a public stable release. Version `0.1.0-rc.1` is published at the immutable Git tag `v0.1.0-rc.1`. A fresh isolated profile installed that exact tag, matched the source and cache byte-for-byte, discovered exactly the two bundled skills in a new task, and passed remove, pinned-marketplace refresh, and reinstall checks without changing workspace artifacts. See the [Git distribution evidence](tests/evidence/0.1.0-rc.1/git-distribution.md), the [preceding local verification evidence](tests/evidence/0.1.0-rc.1+codex.20260715065455/), and the [release checklist](tests/release-checklist.md).
 
 Stable and public-directory publication remain intentionally blocked until every applicable checklist item is evidenced, including the owner's license, publisher identity, remaining safety/resume/execute forward tests, and public-distribution requirements. Private Git distribution is limited to collaborators who already have repository access.
 

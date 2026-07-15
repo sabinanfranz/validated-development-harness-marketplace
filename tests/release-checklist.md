@@ -46,6 +46,7 @@ evidence. Store dated run evidence under `tests/evidence/<version>/`.
 
 - [x] Two isolated clean profiles install one plugin and discover exactly two skills in a new task.
 - [x] OMC, MCP, Node.js, Python, Git, and external agent packages are not requested at runtime.
+- [x] A fresh isolated profile installs exact private Git tag `v0.1.0-rc.1`, matches the tagged source and cache byte-for-byte, discovers exactly two skills before and after reinstall, keeps one cache version, and preserves a workspace sentinel through remove, pinned-marketplace refresh, and reinstall.
 - [ ] Upgrade loads only the new version and preserves compatible artifacts.
 - [ ] Incompatible artifacts stop at `migration_required` with instructions.
 - [x] Uninstall removes the plugin but preserves project `planning-runs` artifacts and marketplace source.

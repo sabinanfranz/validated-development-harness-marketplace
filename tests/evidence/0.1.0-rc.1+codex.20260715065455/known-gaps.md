@@ -12,9 +12,9 @@
 ## Still Required Before Stable Or Public Release
 
 - Repository owner selects a license and real publisher identity.
-- Repository URL, commit/tag, and remote publication are created; a fresh Git-ref install/update is tested.
+- The private Git tag and exact-ref install are now verified separately in `../0.1.0-rc.1/git-distribution.md`; a public repository and public redistribution rights remain unavailable until the owner selects a license.
 - Resume compatibility, immutable-owner rejection, pending-write interruption recovery, incompatible-artifact migration, symlink/junction/reparse containment, dirty-overlap authority, full execute/gap closure, and harness-owned Level 3 paths receive forward tests.
 - Full Korean/English routing matrix is run three fresh tasks per explicit, implicit, and negative case.
 - Desktop workspace sharing and, if chosen, public Plugins Directory metadata/publisher/listing requirements are completed.
 
-Decision: **GO for a controlled local-checkout pilot; NO-GO for stable, Git-distributed, or public-directory release.**
+Decision: **GO for controlled local-checkout and private Git RC pilots; NO-GO for stable, public Git, or public-directory release.**
