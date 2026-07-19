@@ -1,5 +1,7 @@
 # Private Git Distribution Evidence
 
+> Historical note (2026-07-20): this file records the original private-pilot verification. Public MIT-licensed distribution follows as `v0.1.0-rc.2`; the immutable `v0.1.0-rc.1` tag remains unchanged.
+
 - Date: 2026-07-15
 - Codex CLI: `0.141.0`
 - Repository: `sabinanfranz/validated-development-harness-marketplace`
