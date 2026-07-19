@@ -55,5 +55,6 @@ evidence. Store dated run evidence under `tests/evidence/<version>/`.
 ## Distribution decision
 
 - [x] Repository owner selects and adds the MIT License.
+- [x] Public tag `v0.1.0-rc.2` contains the MIT License and installs from an empty unauthenticated Git environment with one cache version and exactly two bundled skills.
 - [ ] Stable release metadata names the license and public repository URL.
 - [ ] Public-directory release, if selected, has a verified publisher plus public website, support, privacy, and terms URLs, listing assets, starter prompts, and exactly five positive and three negative reproducible submission cases.
