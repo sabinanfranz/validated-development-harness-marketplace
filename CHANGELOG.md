@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0-rc.2 - Public Git release candidate
+
+- Add the MIT License with `sabinanfranz` as the copyright holder.
+- Prepare the repository for public, credential-free Git installation.
+- Preserve the `level-3-protocol-v1`, `validated-plan/v1`, and `development-harness/v1` workflow contracts from `0.1.0-rc.1`.
+
 ## 0.1.0-rc.1 - Release candidate
 
 Artifact compatibility:

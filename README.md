@@ -9,9 +9,9 @@ The plugin has no runtime dependency on OMC, MCP servers, external agent package
 
 ## Release status
 
-This checkout is a private Git release candidate, not a public stable release. Version `0.1.0-rc.1` is published at the immutable Git tag `v0.1.0-rc.1`. A fresh isolated profile installed that exact tag, matched the source and cache byte-for-byte, discovered exactly the two bundled skills in a new task, and passed remove, pinned-marketplace refresh, and reinstall checks without changing workspace artifacts. See the [Git distribution evidence](tests/evidence/0.1.0-rc.1/git-distribution.md), the [preceding local verification evidence](tests/evidence/0.1.0-rc.1+codex.20260715065455/), and the [release checklist](tests/release-checklist.md).
+This checkout is a public Git release candidate, not a stable release. Version `0.1.0-rc.2` adds the MIT License and public distribution metadata without changing either skill's workflow contract. The preceding private `v0.1.0-rc.1` pilot matched the source and cache byte-for-byte, discovered exactly the two bundled skills in a new task, and passed remove, pinned-marketplace refresh, and reinstall checks without changing workspace artifacts. See the [Git distribution evidence](tests/evidence/0.1.0-rc.1/git-distribution.md), the [preceding local verification evidence](tests/evidence/0.1.0-rc.1+codex.20260715065455/), and the [release checklist](tests/release-checklist.md).
 
-Stable and public-directory publication remain intentionally blocked until every applicable checklist item is evidenced, including the owner's license, publisher identity, remaining safety/resume/execute forward tests, and public-distribution requirements. Private Git distribution is limited to collaborators who already have repository access.
+Stable and public-directory publication remain intentionally blocked until every applicable checklist item is evidenced, including publisher identity, remaining safety/resume/execute forward tests, and directory-submission requirements. The public Git RC is available under the MIT License.
 
 ## Runtime contract
 
@@ -39,18 +39,18 @@ Start a new Codex task after installation so the two skills are loaded from the 
 
 ## Install from Git
 
-Grant the recipient access to the private repository, then install the immutable RC tag:
+Install the immutable public RC tag:
 
 ```bash
-codex plugin marketplace add sabinanfranz/validated-development-harness-marketplace --ref v0.1.0-rc.1
+codex plugin marketplace add sabinanfranz/validated-development-harness-marketplace --ref v0.1.0-rc.2
 codex plugin add validated-development-harness@validated-harnesses
 ```
 
-The recipient's Git credentials must be able to clone the private repository. Use `main` only for development; keep shared installs pinned to a tag or commit.
+No GitHub account is required for a public clone. Use `main` only for development; keep shared installs pinned to a tag or commit.
 
 ## Choose a distribution path
 
-- **Repository or team install:** grant repository access and use the pinned Git marketplace commands above. This is the current controlled distribution path.
+- **Repository or team install:** use the pinned public Git marketplace commands above. This is the current RC distribution path.
 - **Workspace sharing:** after installing the plugin in the ChatGPT desktop app, its owner can share it with selected workspace members or groups when workspace policy permits. See the official [Build plugins](https://learn.chatgpt.com/docs/build-plugins.md) guide.
 - **Public Plugins Directory:** use the official submission flow only after publisher verification, listing assets, website/support/privacy/terms URLs, final skills, starter prompts, and reproducible tests are ready. The official guide requires five positive and three negative submission cases; this repository keeps that routing-case shape in `tests/fixtures/routing-cases.json`. See [Submit plugins](https://learn.chatgpt.com/docs/submit-plugins.md).
 
@@ -133,3 +133,7 @@ This removes the configured marketplace reference, not the source checkout or pr
 - Unsupported or read-only execution environments fail closed with an actionable status rather than silently skipping evidence.
 
 See [tests/release-checklist.md](tests/release-checklist.md) for the stable-release gate.
+
+## License
+
+Released under the [MIT License](LICENSE).

@@ -54,6 +54,6 @@ evidence. Store dated run evidence under `tests/evidence/<version>/`.
 
 ## Distribution decision
 
-- [ ] Repository owner selects and adds a license; do not infer redistribution rights from source availability.
+- [x] Repository owner selects and adds the MIT License.
 - [ ] Stable release metadata names the license and public repository URL.
 - [ ] Public-directory release, if selected, has a verified publisher plus public website, support, privacy, and terms URLs, listing assets, starter prompts, and exactly five positive and three negative reproducible submission cases.
